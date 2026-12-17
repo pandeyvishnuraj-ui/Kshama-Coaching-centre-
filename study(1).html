@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kshama Coaching Centre - Navodaya notes, PDF study material, practice tests and PYQ">
+<title>Study Zone | Kshama Coaching Centre</title>
+<style>
+:root{--navy:#123b82;--blue:#1769d2;--sky:#eaf4ff;--ink:#14233b;--muted:#61718a;--line:#dce8f5;--white:#fff}*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#f7faff;line-height:1.6}.wrap{width:min(1050px,92%);margin:auto}header{background:#fff;padding:14px 0;box-shadow:0 3px 18px #123b8212}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;padding:10px 15px;border-radius:9px;text-decoration:none;border:0;cursor:pointer;font-weight:700}.btn.light{background:var(--sky);color:var(--navy)}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.subject{scroll-margin-top:12px}.subject h2{margin-top:0}h1,h2,h3{color:var(--navy)}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tabs a{background:#eaf4ff;border-radius:30px;padding:8px 12px;text-decoration:none;font-weight:700}.question{padding:14px;border:1px solid var(--line);border-radius:12px;margin:12px 0;background:#fff}label{display:block;margin:7px 0}.note-item{border-top:1px solid var(--line);padding:12px 0}.status{padding:10px;background:#f1f6fc;border-radius:9px}.empty{color:var(--muted);font-size:14px}.hide{display:none}@media(max-width:520px){h1{font-size:25px}.card{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><b>KSHAMA COACHING CENTRE</b><div><a href="index.html">मुख्य पेज</a>　|　<a href="admin.html">Admin Login</a></div></div></header>
+<main class="wrap">
+<h1>Jawahar Navodaya Vidyalaya – Study Zone</h1>
+<p class="muted">कक्षा 5 प्रवेश परीक्षा की तैयारी के लिए विषयवार नोट्स, PDF और अभ्यास।</p>
+<nav class="tabs" aria-label="विषय"><a href="#mental">Mental Ability</a><a href="#maths">Mathematics</a><a href="#hindi">Hindi</a><a href="#english">English</a><a href="#evs">EVS</a><a href="#tests">Online Test</a><a href="#pyq">PYQ</a></nav>
+<section class="card"><h2>📚 विषयवार PDF Notes</h2><p class="muted">Admin द्वारा Supabase में जोड़े गए नोट्स यहाँ दिखाई देंगे। PDF खोलने या डाउनलोड करने के लिए बटन दबाएँ।</p><div id="notesStatus" class="status">नोट्स लोड हो रहे हैं…</div><div id="notesList" class="grid"></div></section>
+<div class="grid">
+<article class="card subject" id="mental"><h2>🧠 Mental Ability & Reasoning</h2><p>श्रृंखला, समानता, वर्गीकरण, आकृति पहचान और पैटर्न।</p><ul><li>संख्या/आकृति में बदलता क्रम पहचानें।</li><li>समानता में दोनों जोड़ों का संबंध खोजें।</li><li>अलग विकल्प चुनते समय सभी विकल्पों की तुलना करें।</li></ul></article>
+<article class="card subject" id="maths"><h2>➗ Mathematics</h2><p>संख्या ज्ञान, जोड़-घटाव, गुणा-भाग, भिन्न और मापन।</p><ul><li>प्रश्न में दी गई संख्याएँ पहले लिखें।</li><li>इकाइयों को समान रखें।</li><li>गणना के बाद उत्तर जाँचें।</li></ul></article>
+<article class="card subject" id="hindi"><h2>📖 Hindi</h2><p>गद्यांश, शब्दार्थ, विलोम, पर्यायवाची और व्याकरण।</p><ul><li>गद्यांश ध्यान से पूरा पढ़ें।</li><li>शब्द का अर्थ वाक्य के संदर्भ से समझें।</li><li>वाक्य में संज्ञा और क्रिया पहचानें।</li></ul></article>
+<article class="card subject" id="english"><h2>🔤 English</h2><p>Vocabulary, grammar, comprehension and sentence practice.</p><ul><li>Read the full passage carefully.</li><li>Learn common synonyms and antonyms.</li><li>Check subject–verb agreement.</li></ul></article>
+<article class="card subject" id="evs"><h2>🌱 EVS</h2><p>पर्यावरण, पौधे, पशु, शरीर, जल और हमारा समाज।</p><ul><li>प्राकृतिक संसाधनों का संरक्षण करें।</li><li>पौधों और जीव-जंतुओं के उपयोग समझें।</li><li>स्वच्छता और स्वास्थ्य की अच्छी आदतें अपनाएँ।</li></ul></article>
+</div>
+<section class="card" id="tests"><h2>📝 Online Test</h2><p class="muted">नमूना अभ्यास टेस्ट — उत्तर चुनें और अपना स्कोर देखें।</p><form id="quiz">
+<div class="question"><b>1. श्रृंखला पूरी करें: 2, 4, 6, 8, __</b><label><input type="radio" name="q1" value="10"> 10</label><label><input type="radio" name="q1" value="12"> 12</label></div>
+<div class="question"><b>2. 25 + 17 = ?</b><label><input type="radio" name="q2" value="42"> 42</label><label><input type="radio" name="q2" value="43"> 43</label></div>
+<div class="question"><b>3. “सुंदर” का विलोम क्या है?</b><label><input type="radio" name="q3" value="कुरूप"> कुरूप</label><label><input type="radio" name="q3" value="मनोहर"> मनोहर</label></div>
+<div class="question"><b>4. 5 × 6 = ?</b><label><input type="radio" name="q4" value="30"> 30</label><label><input type="radio" name="q4" value="35"> 35</label></div>
+<div class="question"><b>5. Which word means the opposite of “big”?</b><label><input type="radio" name="q5" value="small"> Small</label><label><input type="radio" name="q5" value="tall"> Tall</label></div>
+<button class="btn" type="submit">जवाब जाँचें</button></form><h3 id="result" aria-live="polite"></h3><div id="onlineTests" class="status">ऑनलाइन टेस्ट लोड हो रहे हैं…</div></section>
+<section class="card" id="pyq"><h2>📄 Previous Year Questions (PYQ)</h2><p>पिछले वर्षों के प्रश्नपत्र यहाँ जोड़े जा सकते हैं। अभी आपके साझा किए गए Supabase schema में PYQ की table नहीं है, इसलिए इस सेक्शन में प्रश्नपत्र अपने-आप नहीं आएँगे।</p><p class="muted">Admin panel और PYQ database setup पूरा होने के बाद यहाँ PDF लिंक दिखाए जा सकते हैं।</p></section>
+<p class="muted">Kshama Coaching Centre · Navodaya Entrance Preparation</p>
+</main>
+<script>
+// Public project settings. Publishable key is intended for browser use; never place a service-role key here.
+const SUPABASE_URL='https://pqkqltjhaqbegwljehex.supabase.co';
+const SUPABASE_KEY='sb_publishable_FF52Tv0xFsFdF2nmn-22LQ_2_xA5lGJ';
+async function loadRows(table,query='select=*'){
+ const res=await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`,{headers:{apikey:SUPABASE_KEY,Authorization:`Bearer ${SUPABASE_KEY}`}});
+ if(!res.ok) throw new Error(`${table}: ${res.status}`); return res.json();
+}
+function safeText(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+(async()=>{
+ const box=document.getElementById('notesList'),status=document.getElementById('notesStatus');
+ try{const rows=await loadRows('notes','select=id,subject,title,description,file_url&order=created_at.desc');
+  status.textContent=rows.length?`कुल ${rows.length} नोट्स उपलब्ध हैं।`:'अभी कोई PDF नोट्स अपलोड नहीं किए गए हैं।';
+  box.innerHTML=rows.map(n=>`<article class="card"><b>${safeText(n.subject)}</b><h3>${safeText(n.title)}</h3><p>${safeText(n.description||'')}</p>${n.file_url?`<a class="btn" href="${safeText(n.file_url)}" target="_blank" rel="noopener">PDF खोलें</a> <a class="btn light" href="${safeText(n.file_url)}" download>डाउनलोड</a>`:'<span class="empty">PDF लिंक उपलब्ध नहीं है।</span>'}</article>`).join('');
+ }catch(e){status.textContent='Notes अभी लोड नहीं हो सके। Supabase URL, key और public read policy जाँचें।';}
+ const testBox=document.getElementById('onlineTests');
+ try{const tests=await loadRows('tests','select=id,title,subject,published&published=eq.true&order=created_at.desc');
+  testBox.innerHTML=tests.length?'<b>Admin द्वारा प्रकाशित टेस्ट:</b><ul>'+tests.map(t=>`<li>${safeText(t.subject)} — ${safeText(t.title)}</li>`).join('')+'</ul>':'अभी Admin द्वारा कोई ऑनलाइन टेस्ट प्रकाशित नहीं किया गया है।';
+ }catch(e){testBox.textContent='Published tests अभी लोड नहीं हो सके।';}
+})();
+document.getElementById('quiz').addEventListener('submit',function(e){e.preventDefault();const a={q1:'10',q2:'42',q3:'कुरूप',q4:'30',q5:'small'};let score=0;for(const [k,v] of Object.entries(a)){if(this.elements[k].value===v)score++;}document.getElementById('result').textContent='आपका स्कोर: '+score+' / 5';});
+</script>
+</body></html>
